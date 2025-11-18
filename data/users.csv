@@ -1,0 +1,2 @@
+user_id,name,date,image_path,embedding_path
+user_1_20251117215917,steven herrera,2025-11-17 21:59:17,data/images/user_1_20251117215917.jpg,data/embeddings/user_1_20251117215917.npy
